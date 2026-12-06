@@ -1,0 +1,57 @@
+name: DB Migrate (Aiven PostgreSQL)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'db/**'
+      - 'scripts/migrate.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aiven-db-migrate-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - run: npm ci
+
+      - name: Install pinned aiven-client
+        run: pip install "aiven-client==4.3.0"
+
+      - name: Fetch Aiven CA cert & URIs, run migrate + verify
+        env:
+          AIVEN_API_TOKEN: ${{ secrets.AIVEN_API_TOKEN || secrets.AVN_TOKEN }}
+          AIVEN_PROJECT: ${{ secrets.AIVEN_PROJECT }}
+          AIVEN_PG_SERVICE: ${{ secrets.AIVEN_PG_SERVICE }}
+          AIVEN_APP_POOL_NAME: ${{ secrets.AIVEN_APP_POOL_NAME }}
+        run: |
+          set -euo pipefail
+          export AVN_AUTH_TOKEN="$AIVEN_API_TOKEN"
+          avn project ca-get --project "$AIVEN_PROJECT" --target-filepath /tmp/aiven-ca.pem
+
+          DIRECT_URI=$(avn service get "$AIVEN_PG_SERVICE" --project "$AIVEN_PROJECT" --json | jq -r '.service_uri')
+          echo "::add-mask::$DIRECT_URI"
+
+          POOLED_URI=$(avn service connection-pool-list "$AIVEN_PG_SERVICE" --project "$AIVEN_PROJECT" --json | jq -r ".[] | select(.pool_name==\"$AIVEN_APP_POOL_NAME\") | .connection_uri")
+          echo "::add-mask::$POOLED_URI"
+
+          export AIVEN_CA_CERT_PATH=/tmp/aiven-ca.pem
+          export DIRECT_DATABASE_URL="$DIRECT_URI"
+          export POOLED_DATABASE_URL="$POOLED_URI"
+
+          npm run migrate
+          npm run verify:catalog
+          npm run verify:rls

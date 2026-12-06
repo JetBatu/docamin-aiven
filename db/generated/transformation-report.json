@@ -1,0 +1,2877 @@
+{
+  "source_path": "/home/antigravity/JetBatu/docamin/supabase/migrations/0001_baseline.sql",
+  "source_sha256": "01b2aa2ee2b230ffa59ecbd1b49bd38ba161d55b766c9fac9ec794458ce16a40",
+  "output_path": "db/migrations/0001_baseline_aiven.sql",
+  "output_sha256": "d6b6682b46cfe2920a7b95931af99696d174e370a3ae6c99a2a214e152b9e1b3",
+  "total_changes": 477,
+  "rule_counts": {
+    "move_extension_to_layer": 3,
+    "strip_pg_dump_session_setting": 21,
+    "remove_owner_to": 2,
+    "extract_seed_insert": 451
+  },
+  "changes": [
+    {
+      "line": 7,
+      "rule": "move_extension_to_layer",
+      "before": "CREATE EXTENSION IF NOT EXISTS \"pgcrypto\";",
+      "after": "(moved to db/extensions/0001_extensions.sql)"
+    },
+    {
+      "line": 8,
+      "rule": "move_extension_to_layer",
+      "before": "CREATE EXTENSION IF NOT EXISTS \"pg_trgm\";",
+      "after": "(moved to db/extensions/0001_extensions.sql)"
+    },
+    {
+      "line": 9,
+      "rule": "move_extension_to_layer",
+      "before": "CREATE EXTENSION IF NOT EXISTS \"uuid-ossp\";",
+      "after": "(moved to db/extensions/0001_extensions.sql)"
+    },
+    {
+      "line": 25,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET statement_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 26,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET lock_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 27,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET idle_in_transaction_session_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 28,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET client_encoding = 'UTF8';",
+      "after": "(removed)"
+    },
+    {
+      "line": 29,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET standard_conforming_strings = on;",
+      "after": "(removed)"
+    },
+    {
+      "line": 30,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SELECT pg_catalog.set_config('search_path', '', false);",
+      "after": "(removed)"
+    },
+    {
+      "line": 32,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET xmloption = content;",
+      "after": "(removed)"
+    },
+    {
+      "line": 33,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET client_min_messages = warning;",
+      "after": "(removed)"
+    },
+    {
+      "line": 34,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET row_security = off;",
+      "after": "(removed)"
+    },
+    {
+      "line": 1042,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET default_tablespace = '';",
+      "after": "(removed)"
+    },
+    {
+      "line": 1044,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET default_table_access_method = heap;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5228,
+      "rule": "remove_owner_to",
+      "before": "ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public GRANT SELECT,USAGE ON SEQUENCES TO service_role;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5235,
+      "rule": "remove_owner_to",
+      "before": "ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public GRANT SELECT,INSERT,DELETE,UPDATE ON TABLES TO service_role;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5363,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET statement_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5364,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET lock_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5365,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET idle_in_transaction_session_timeout = 0;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5366,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET client_encoding = 'UTF8';",
+      "after": "(removed)"
+    },
+    {
+      "line": 5367,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET standard_conforming_strings = on;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5368,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SELECT pg_catalog.set_config('search_path', '', false);",
+      "after": "(removed)"
+    },
+    {
+      "line": 5370,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET xmloption = content;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5371,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET client_min_messages = warning;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5372,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET row_security = off;",
+      "after": "(removed)"
+    },
+    {
+      "line": 5378,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_document_types (id, code, names, descriptions, created_at,...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5379,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_document_types (id, code, names, descriptions, created_at,...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5380,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_document_types (id, code, names, descriptions, created_at,...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5381,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_document_types (id, code, names, descriptions, created_at,...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5388,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5389,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5390,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5391,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5392,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5393,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5394,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5395,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5396,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5397,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5398,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5399,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5400,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5401,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5402,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5403,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5404,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5405,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5406,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5407,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5408,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5409,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5410,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5411,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5412,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5413,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5414,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5415,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5416,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5417,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5418,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5419,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5420,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5421,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5422,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5423,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5424,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5425,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5426,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5427,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5428,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5429,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5430,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5431,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5432,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5433,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5434,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5435,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5436,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5437,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5438,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5439,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5440,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5441,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5442,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5443,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5444,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5445,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5446,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5447,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5448,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5449,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5450,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5451,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5452,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5453,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5454,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5455,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5456,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5457,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5458,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5459,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5460,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5461,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5462,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5463,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5464,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5465,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5466,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5467,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5468,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5469,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5470,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5471,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5472,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5473,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5474,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5475,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5476,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5477,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5478,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5479,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5480,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5481,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5482,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5483,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5484,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5485,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5486,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5487,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5488,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5489,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5490,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5491,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5492,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5493,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5494,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5495,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5496,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5497,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5498,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5499,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5500,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5501,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5502,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5503,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5504,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5505,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5506,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5507,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5508,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5509,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5510,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5511,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5512,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5513,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5514,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5515,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5516,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5517,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5518,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5519,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5520,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5521,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5522,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5523,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5524,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5525,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5526,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5527,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5528,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5529,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5530,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5531,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5532,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5533,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5534,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5535,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5536,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5537,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5538,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5539,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5540,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5541,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5542,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5543,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5544,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5545,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5546,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5547,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5548,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5549,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5550,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5551,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5552,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5553,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5554,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5555,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5556,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5557,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5558,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5559,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5560,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5561,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5562,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5563,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5564,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5565,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5566,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5567,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5568,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5569,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5570,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5571,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5572,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5573,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5574,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5575,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5576,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5577,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5578,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5579,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5580,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5581,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5582,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5583,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5584,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5585,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5586,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5587,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5588,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5589,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5590,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5591,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5592,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5593,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5594,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5595,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5596,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5597,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5598,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5599,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5600,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5601,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5602,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5603,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5604,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5605,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5606,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5607,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5608,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5609,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5610,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5611,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5612,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5613,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5614,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5615,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5616,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5617,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5618,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5619,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5620,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5621,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5622,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5623,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5624,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5625,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5626,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5627,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5628,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5629,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5630,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5631,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5632,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5633,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5634,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5635,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5636,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5637,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5638,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5639,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5640,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5641,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5642,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5643,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5644,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5645,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5646,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5647,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5648,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5649,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5650,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5651,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5652,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5653,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5654,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5655,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5656,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5657,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_export_labels (id, language, key, text, created_at, update...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5664,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standards (id, code, edition, title, is_active, created_at...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5665,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standards (id, code, edition, title, is_active, created_at...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5666,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standards (id, code, edition, title, is_active, created_at...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5667,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standards (id, code, edition, title, is_active, created_at...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5674,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5687,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5700,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5713,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5726,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5739,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5757,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5770,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5788,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5801,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5819,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5832,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_prompt_templates (id, organization_id, standard_id, docume...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5856,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_settings (key, value, updated_at) VALUES ('monthly_documen...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5863,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5864,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5865,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5866,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5867,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5868,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5869,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5870,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5871,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5872,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5873,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5874,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5875,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5876,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5877,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5878,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5879,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5880,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5881,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5882,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5883,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5884,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5885,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5886,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5887,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5888,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5889,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5890,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5891,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5892,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5893,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5894,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clauses (id, standard_id, clause_number, title, s...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5901,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5902,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5903,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5904,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5905,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5906,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5907,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5908,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5909,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5910,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5911,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5912,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5913,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5914,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5915,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5916,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5917,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5918,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5919,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5920,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5921,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5922,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5923,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5924,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5925,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5926,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5927,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5928,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5929,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5930,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5931,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5932,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5933,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5934,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5935,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5936,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5937,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5938,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5939,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5940,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5941,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5942,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5943,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5944,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5945,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5946,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5947,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5948,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5949,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5950,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5951,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5952,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5953,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5954,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5955,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5956,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5957,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5958,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5959,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5960,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5961,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5962,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5963,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5964,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5965,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5966,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5967,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5968,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5969,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5970,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5971,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5972,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5973,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5974,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5975,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5976,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5977,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5978,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5979,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5980,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5981,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5982,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5983,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5984,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5985,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5986,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5987,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5988,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5989,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5990,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5991,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5992,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5993,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5994,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5995,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5996,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5997,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5998,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 5999,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6000,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6001,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6002,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6003,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6004,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6005,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6006,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6007,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6008,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6009,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6010,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6011,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6012,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6013,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6014,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6015,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6016,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6017,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6018,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6019,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6020,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6021,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6022,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6023,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6024,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6025,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6026,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6027,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6028,
+      "rule": "extract_seed_insert",
+      "before": "INSERT INTO public.dm_standard_clause_translations (id, clause_id, language, tit...",
+      "after": "(moved to db/seed/0001_seed.sql)"
+    },
+    {
+      "line": 6036,
+      "rule": "strip_pg_dump_session_setting",
+      "before": "SET row_security = on;",
+      "after": "(removed)"
+    }
+  ]
+}

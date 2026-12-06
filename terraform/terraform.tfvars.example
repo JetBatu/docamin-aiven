@@ -1,0 +1,10 @@
+aiven_project          = "my-aiven-project"
+cloud_name             = "aws-eu-central-1"
+plan                   = "startup-4"
+service_name           = "docamin-pg"
+database_name          = "defaultdb"
+app_username           = "docamin_app"
+pool_name              = "docamin-app-pool"
+pool_size              = 20
+termination_protection = true
+ip_filter              = ["0.0.0.0/0"]

@@ -1,0 +1,9 @@
+{
+  "source_repo": "https://github.com/JetBatu/docamin",
+  "source_branch": "main",
+  "source_commit_sha": "ebce7dc3009a54854aa7ee799bf8e974033bfb9e",
+  "baseline_path": "supabase/migrations/0001_baseline.sql",
+  "baseline_sha256": "01b2aa2ee2b230ffa59ecbd1b49bd38ba161d55b766c9fac9ec794458ce16a40",
+  "pg_major_version": 17,
+  "pg_dump_version": "17.12"
+}
