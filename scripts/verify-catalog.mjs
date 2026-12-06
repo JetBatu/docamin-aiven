@@ -76,6 +76,7 @@ async function fetchCatalog(client) {
     JOIN pg_class c ON c.oid = con.conrelid
     JOIN pg_namespace n ON n.oid = con.connamespace
     WHERE n.nspname = 'public'
+      AND con.contype <> 'n'
     ORDER BY c.relname, con.conname
   `);
 
