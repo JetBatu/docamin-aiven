@@ -1,0 +1,9 @@
+# Example remote state backend (S3)
+# terraform {
+#   backend "s3" {
+#     bucket         = "docamin-terraform-state"
+#     key            = "aiven-pg/terraform.tfstate"
+#     region         = "eu-central-1"
+#     encrypt        = true
+#   }
+# }

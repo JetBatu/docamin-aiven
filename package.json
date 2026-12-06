@@ -1,0 +1,20 @@
+{
+  "name": "docamin-aiven",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aiven for PostgreSQL migration, verification, and infrastructure for Docamin",
+  "scripts": {
+    "transform": "node scripts/transform-baseline.mjs",
+    "transform:check": "node scripts/transform-baseline.mjs --check",
+    "lint:sql": "node scripts/lint-sql.mjs",
+    "migrate": "node scripts/migrate.mjs",
+    "migrate:check": "node scripts/migrate.mjs --check",
+    "verify:catalog": "node scripts/verify-catalog.mjs",
+    "verify:rls": "node scripts/verify-rls-runtime.mjs",
+    "check:migrations": "npm run transform:check && npm run lint:sql && npm run migrate:check"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

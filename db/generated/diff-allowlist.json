@@ -1,0 +1,5 @@
+{
+  "ignored_tables": ["schema_migrations"],
+  "ignored_policy_suffix": "_aiven_service_role_all",
+  "reason": "schema_migrations is the Aiven migration runner tracking table; *_aiven_service_role_all policies are required because Aiven PostgreSQL does not support BYPASSRLS."
+}

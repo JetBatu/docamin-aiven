@@ -1,0 +1,82 @@
+name: CI Verify (Aiven PG Compatibility)
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - run: npm ci
+
+      - name: Transform check & SQL lint
+        run: |
+          npm run transform:check
+          npm run lint:sql
+
+      - name: Provision Aiven-like restricted roles
+        run: |
+          node -e '
+          const { Client } = require("pg");
+          (async () => {
+            const c = new Client({ connectionString: "postgresql://postgres:postgres@127.0.0.1:5432/postgres" });
+            await c.connect();
+            await c.query("CREATE ROLE avnadmin LOGIN PASSWORD '\''avnpass'\'' CREATEROLE CREATEDB NOSUPERUSER NOBYPASSRLS;");
+            await c.query("CREATE ROLE docamin_app LOGIN PASSWORD '\''apppass'\'' NOINHERIT NOSUPERUSER NOBYPASSRLS;");
+            await c.query("CREATE DATABASE docamin_aiven OWNER avnadmin;");
+            await c.end();
+          })();
+          '
+
+      - name: Apply migrations (1st run) & verify idempotency (2nd run)
+        env:
+          DIRECT_DATABASE_URL: postgresql://avnadmin:avnpass@127.0.0.1:5432/docamin_aiven
+        run: |
+          npm run migrate
+          npm run migrate
+          npm run migrate:check
+
+      - name: Verify catalog (thresholds & 0 diff)
+        env:
+          DIRECT_DATABASE_URL: postgresql://avnadmin:avnpass@127.0.0.1:5432/docamin_aiven
+        run: npm run verify:catalog
+
+      - name: Verify RLS & pool security runtime
+        env:
+          POOLED_DATABASE_URL: postgresql://docamin_app:apppass@127.0.0.1:5432/docamin_aiven
+        run: npm run verify:rls
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: '1.9.8'
+
+      - name: Terraform fmt & validate
+        working-directory: terraform
+        run: |
+          terraform init -backend=false
+          terraform fmt -check
+          terraform validate

@@ -1,0 +1,5231 @@
+{
+  "tables": [
+    {
+      "tablename": "dm_approval_steps",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_audit_logs",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_change_requests",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_comments",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_departments",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_document_acl",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_document_locks",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_document_sequences",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_document_templates",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_document_types",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_documents",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_export_labels",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_exports",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_invitations",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_long_jobs",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_memberships",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_notifications",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_organizations",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_platform_admins",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_prompt_templates",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_quota_claims",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_revisions",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_settings",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_standard_clause_translations",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_standard_clauses",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_standards",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_stored_files",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_usage_records",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_user_profiles",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "rate_limit_counters",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "seo_metadata",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "seo_revisions",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "translation_audits",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "translation_glossaries",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "translation_items",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "translation_jobs",
+      "rowsecurity": true
+    },
+    {
+      "tablename": "ui_string_translations",
+      "rowsecurity": true
+    }
+  ],
+  "columns": [
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "revision_no",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "role",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "assigned_user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "assigned_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "decision",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "comment",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "decided_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "user_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "entity_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "entity_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "action",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "details",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "ip_address",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "prev_hash",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "column_name": "row_hash",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "kind",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "reason",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "requested_by_user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "assigned_to_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "resolution",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "closed_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_change_requests",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "revision_no",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "author_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "section_anchor",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "text",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "resolved_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_comments",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "manager_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_departments",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "revision_no",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "acknowledged_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "scope",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "subject_role",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "subject_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "subject_type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "subject_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "subject_role",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "access",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_acl",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "user_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "acquired_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_locks",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "type_code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "department_code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "last_value",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "description",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "document_type_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "content_markdown",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "version",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_templates",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "names",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "descriptions",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_document_types",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "document_number",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "document_type_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "standard_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "department_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "language",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "process_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "scope",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "responsibilities",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "additional_notes",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "employee_count",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "content_markdown",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "draft_markdown",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "current_revision",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "effective_date",
+      "data_type": "date",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "next_review_date",
+      "data_type": "date",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "owner_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "related_clause_ids",
+      "data_type": "uuid[]",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "search",
+      "data_type": "tsvector",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "confidential",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "verify_token",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "withdrawn_reason",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "superseded_by_document_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "obsoleted_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "last_reviewed_at",
+      "data_type": "date",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "last_review_outcome",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_documents",
+      "column_name": "source_request_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "language",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "key",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "text",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_export_labels",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "revision_no",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "format",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "file_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_exports",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "provider",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "model",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "prompt_tokens",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "completion_tokens",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "duration_ms",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "error_code",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "email",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "roles",
+      "data_type": "text[]",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "token_hash",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "accepted_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "invited_by",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_invitations",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "payload",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "result",
+      "data_type": "jsonb",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "owner_kind",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "owner_id",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "roles",
+      "data_type": "text[]",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "is_default",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "display_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "email",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "email_notifications",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_memberships",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "payload",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "read_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_notifications",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "sector",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "country",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "address",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "employee_count",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "default_language",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "primary_standard_code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "logo_storage_key",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "quality_policy_summary",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "document_number_pattern",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "separation_of_duties",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "review_interval_months",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "paper_size",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "ai_notice",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "created_by",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "is_deleted",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "deleted_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_organizations",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_platform_admins",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_platform_admins",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_platform_admins",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "standard_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "document_type_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "language",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "system_prompt",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "user_prompt_template",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "version",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "column_name": "kind",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "column_name": "period_start",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "column_name": "used",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "document_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "revision_no",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "change_description",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "created_by_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "content_snapshot",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_revisions",
+      "column_name": "content_hash",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_settings",
+      "column_name": "key",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_settings",
+      "column_name": "value",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_settings",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "clause_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "language",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "standard_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "clause_number",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "edition",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_standards",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "storage_key",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "file_name",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "content_type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "size_bytes",
+      "data_type": "bigint",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_stored_files",
+      "column_name": "created_by_user_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "period",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "generations",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "prompt_tokens",
+      "data_type": "bigint",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "completion_tokens",
+      "data_type": "bigint",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "estimated_cost",
+      "data_type": "numeric(12,4)",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_usage_records",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "full_name",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "avatar_url",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "deleted_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "document_type_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "reviewer_ids",
+      "data_type": "uuid[]",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "approver_ids",
+      "data_type": "uuid[]",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "rate_limit_counters",
+      "column_name": "key",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "rate_limit_counters",
+      "column_name": "window_start",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "rate_limit_counters",
+      "column_name": "hits",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "content_type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "content_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "locale",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "meta_title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "meta_description",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "focus_keyword",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "secondary_keywords",
+      "data_type": "text[]",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "og_title",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "og_description",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "robots_directive",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "source",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "live_revision_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "active_content_hash",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_metadata",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "content_type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "content_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "locale",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "meta_title",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "meta_description",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "focus_keyword",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "secondary_keywords",
+      "data_type": "text[]",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "og_title",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "og_description",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "source",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "readiness_score",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "audit_findings",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "advisory_notes",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "internal_link_suggestions",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "input_hash",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "prompt_version",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "model",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "token_usage",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "latency_ms",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "attempt_count",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "next_retry_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "locked_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "error_message",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "approved_by",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "approved_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "seo_revisions",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "course_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "language_code",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "job_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "score",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "model_used",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "summary",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "issues",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_audits",
+      "column_name": "audited_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_glossaries",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_glossaries",
+      "column_name": "course_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_glossaries",
+      "column_name": "terms",
+      "data_type": "jsonb",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_glossaries",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_glossaries",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "job_id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "item_type",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "item_id",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "source_text",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "translated_text",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "translated_data",
+      "data_type": "jsonb",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "error_message",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "attempts",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_items",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "course_id",
+      "data_type": "uuid",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "target_language",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "progress_pct",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "current_step",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "total_items",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "completed_items",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "failed_items",
+      "data_type": "integer",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "error_message",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "translation_jobs",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "id",
+      "data_type": "uuid",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "key",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "locale",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "value",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "status",
+      "data_type": "text",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "quality_score",
+      "data_type": "integer",
+      "not_null": false
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "audit_summary",
+      "data_type": "text",
+      "not_null": false
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "audited_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    },
+    {
+      "table_name": "ui_string_translations",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true
+    }
+  ],
+  "policies": [
+    {
+      "tablename": "dm_approval_steps",
+      "policyname": "dm_steps_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_approval_steps",
+      "policyname": "dm_steps_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_approval_steps",
+      "policyname": "dm_steps_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_audit_logs",
+      "policyname": "dm_audit_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "policyname": "dm_change_requests_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "policyname": "dm_change_requests_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "policyname": "dm_change_requests_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "policyname": "dm_change_requests_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_comments",
+      "policyname": "dm_comments_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_comments",
+      "policyname": "dm_comments_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_comments",
+      "policyname": "dm_comments_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_departments",
+      "policyname": "dm_departments_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_departments",
+      "policyname": "dm_departments_write",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "policyname": "dm_distribution_acks_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "policyname": "dm_distribution_acks_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "policyname": "dm_distribution_acks_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "policyname": "dm_distribution_rules_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "policyname": "dm_distribution_rules_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "policyname": "dm_distribution_rules_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "policyname": "dm_distribution_rules_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "policyname": "dm_document_acl_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "policyname": "dm_document_acl_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "policyname": "dm_document_acl_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "policyname": "dm_document_acl_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "policyname": "dm_document_locks_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "policyname": "dm_document_locks_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "policyname": "dm_document_locks_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "policyname": "dm_document_locks_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_document_sequences",
+      "policyname": "dm_document_sequences_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "policyname": "dm_document_templates_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "policyname": "dm_document_templates_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "policyname": "dm_document_templates_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "policyname": "dm_document_templates_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_document_types",
+      "policyname": "dm_document_types_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_document_types",
+      "policyname": "dm_document_types_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_documents",
+      "policyname": "dm_documents_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_documents",
+      "policyname": "dm_documents_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_documents",
+      "policyname": "dm_documents_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_documents",
+      "policyname": "dm_documents_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_export_labels",
+      "policyname": "dm_export_labels_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_export_labels",
+      "policyname": "dm_export_labels_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_exports",
+      "policyname": "dm_exports_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_exports",
+      "policyname": "dm_exports_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "policyname": "dm_jobs_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "policyname": "dm_jobs_write",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_invitations",
+      "policyname": "dm_invitations_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_memberships",
+      "policyname": "dm_memberships_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_memberships",
+      "policyname": "dm_memberships_manage",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_memberships",
+      "policyname": "dm_memberships_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_notifications",
+      "policyname": "dm_notifications_own",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_notifications",
+      "policyname": "dm_notifications_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_organizations",
+      "policyname": "dm_org_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_organizations",
+      "policyname": "dm_org_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_platform_admins",
+      "policyname": "dm_platform_admins_self",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_prompt_templates",
+      "policyname": "dm_prompt_templates_org_write",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_prompt_templates",
+      "policyname": "dm_prompt_templates_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_revisions",
+      "policyname": "dm_revisions_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_revisions",
+      "policyname": "dm_revisions_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_standard_clause_translations",
+      "policyname": "dm_standard_clause_translations_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_standard_clause_translations",
+      "policyname": "dm_standard_clause_translations_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_standard_clauses",
+      "policyname": "dm_standard_clauses_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_standard_clauses",
+      "policyname": "dm_standard_clauses_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_standards",
+      "policyname": "dm_standards_admin",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "dm_standards",
+      "policyname": "dm_standards_read",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_stored_files",
+      "policyname": "dm_files_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_stored_files",
+      "policyname": "dm_files_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_usage_records",
+      "policyname": "dm_usage_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_user_profiles",
+      "policyname": "dm_user_profiles_insert_own",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_user_profiles",
+      "policyname": "dm_user_profiles_select_own",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_user_profiles",
+      "policyname": "dm_user_profiles_update_own",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "policyname": "dm_workflow_defaults_delete",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "policyname": "dm_workflow_defaults_insert",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "policyname": "dm_workflow_defaults_select",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "policyname": "dm_workflow_defaults_update",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "seo_metadata",
+      "policyname": "admin_write_seo_metadata",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "seo_metadata",
+      "policyname": "public_read_seo_metadata",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "public"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "seo_revisions",
+      "policyname": "admin_delete_seo_revisions",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "DELETE"
+    },
+    {
+      "tablename": "seo_revisions",
+      "policyname": "admin_insert_seo_revisions",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "INSERT"
+    },
+    {
+      "tablename": "seo_revisions",
+      "policyname": "admin_read_seo_revisions",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "SELECT"
+    },
+    {
+      "tablename": "seo_revisions",
+      "policyname": "admin_update_seo_revisions",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "UPDATE"
+    },
+    {
+      "tablename": "translation_audits",
+      "policyname": "admin_manage_translation_audits",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "translation_glossaries",
+      "policyname": "admin_manage_glossaries",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "translation_items",
+      "policyname": "admin_manage_translation_items",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "translation_jobs",
+      "policyname": "admin_manage_translation_jobs",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "ui_string_translations",
+      "policyname": "admin_manage_ui_strings",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "authenticated"
+      ],
+      "cmd": "ALL"
+    },
+    {
+      "tablename": "ui_string_translations",
+      "policyname": "public_view_published_ui_strings",
+      "permissive": "PERMISSIVE",
+      "roles": [
+        "public"
+      ],
+      "cmd": "SELECT"
+    }
+  ],
+  "functions": [
+    {
+      "proname": "claim_translation_job",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_worker text, p_stale_before timestamp with time zone"
+    },
+    {
+      "proname": "delete_my_account",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_accept_invitation",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_token_hash text, p_display_name text"
+    },
+    {
+      "proname": "dm_audit_block_deletes",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_audit_block_edits",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_audit_chain_before_insert",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_audit_document_delete",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_audit_row_hash",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_prev text, p_id uuid, p_org uuid, p_entity_name text, p_entity_id uuid, p_action text, p_details jsonb, p_created_at timestamp with time zone"
+    },
+    {
+      "proname": "dm_can_edit_document",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_doc uuid"
+    },
+    {
+      "proname": "dm_check_approval_step_immutable",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_check_notification_immutable",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_consume_quota",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_user uuid, p_kind text, p_period text, p_limit integer, p_floor integer, p_tool text"
+    },
+    {
+      "proname": "dm_create_organization",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_name text, p_sector text, p_country text, p_employee_count integer, p_default_language text, p_primary_standard_code text, p_display_name text, p_email text"
+    },
+    {
+      "proname": "dm_document_has_any_acl",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_doc uuid"
+    },
+    {
+      "proname": "dm_execute_retention_purge",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_category text, p_days integer, p_confirm boolean"
+    },
+    {
+      "proname": "dm_export_document_id",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_key text"
+    },
+    {
+      "proname": "dm_guard_membership_mutation",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_has_other_owner",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_exclude_user uuid"
+    },
+    {
+      "proname": "dm_has_role",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_roles text[]"
+    },
+    {
+      "proname": "dm_is_member",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid"
+    },
+    {
+      "proname": "dm_is_platform_admin",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_next_document_sequence",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_type text, p_department text"
+    },
+    {
+      "proname": "dm_notify",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_user uuid, p_type text, p_payload jsonb"
+    },
+    {
+      "proname": "dm_preview_retention_purge",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_prune_rate_limits",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "dm_record_generation",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid, p_prompt_tokens integer, p_completion_tokens integer, p_cost numeric"
+    },
+    {
+      "proname": "dm_release_quota",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_user uuid, p_kind text, p_period text"
+    },
+    {
+      "proname": "dm_storage_org_id",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_name text"
+    },
+    {
+      "proname": "dm_verify_audit_chain",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_org uuid"
+    },
+    {
+      "proname": "handle_new_user",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "is_admin",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "promote_seo_revision",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_revision_id uuid, p_rollback boolean"
+    },
+    {
+      "proname": "rate_limit_hit",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": "p_key text, p_limit integer, p_window_ms integer"
+    },
+    {
+      "proname": "sync_profile_email",
+      "prosecdef": true,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "touch_seo_metadata_updated_at",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    },
+    {
+      "proname": "trg_dm_revision_content_hash",
+      "prosecdef": false,
+      "proconfig": [
+        "search_path=\"\""
+      ],
+      "args": ""
+    }
+  ],
+  "constraints": [
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_assigned_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_decision_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_approval_steps",
+      "constraint_name": "dm_approval_steps_role_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "constraint_name": "dm_audit_logs_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "constraint_name": "dm_audit_logs_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "constraint_name": "dm_audit_logs_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_assigned_to_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_kind_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_reason_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_requested_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_change_requests",
+      "constraint_name": "dm_change_requests_title_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_comments",
+      "constraint_name": "dm_comments_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_comments",
+      "constraint_name": "dm_comments_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_comments",
+      "constraint_name": "dm_comments_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_comments",
+      "constraint_name": "dm_comments_text_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_comments",
+      "constraint_name": "dm_comments_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_departments",
+      "constraint_name": "dm_departments_code_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_departments",
+      "constraint_name": "dm_departments_organization_id_code_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_departments",
+      "constraint_name": "dm_departments_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_departments",
+      "constraint_name": "dm_departments_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_document_id_revision_no_user_id_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_revision_no_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_distribution_acks",
+      "constraint_name": "dm_distribution_acks_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_scope_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_subject_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_subject_role_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_distribution_rules",
+      "constraint_name": "dm_distribution_rules_subject_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_access_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_subject_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_subject_role_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_subject_type_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_acl",
+      "constraint_name": "dm_document_acl_subject_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_locks",
+      "constraint_name": "dm_document_locks_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_locks",
+      "constraint_name": "dm_document_locks_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_locks",
+      "constraint_name": "dm_document_locks_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_document_locks",
+      "constraint_name": "dm_document_locks_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "constraint_name": "dm_document_sequences_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_sequences",
+      "constraint_name": "dm_document_sequences_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_document_type_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_name_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_organization_id_name_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_document_templates",
+      "constraint_name": "dm_document_templates_version_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_types",
+      "constraint_name": "dm_document_types_code_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_document_types",
+      "constraint_name": "dm_document_types_code_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_document_types",
+      "constraint_name": "dm_document_types_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_department_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_document_type_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_language_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_last_review_outcome_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_organization_id_document_number_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_owner_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_source_request_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_standard_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_superseded_by_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_documents",
+      "constraint_name": "dm_documents_title_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_export_labels",
+      "constraint_name": "dm_export_labels_language_key_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_export_labels",
+      "constraint_name": "dm_export_labels_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_file_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_format_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_exports",
+      "constraint_name": "dm_exports_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "constraint_name": "dm_generation_jobs_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "constraint_name": "dm_generation_jobs_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "constraint_name": "dm_generation_jobs_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "constraint_name": "dm_generation_jobs_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_generation_jobs",
+      "constraint_name": "dm_generation_jobs_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_invitations",
+      "constraint_name": "dm_invitations_invited_by_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_invitations",
+      "constraint_name": "dm_invitations_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_invitations",
+      "constraint_name": "dm_invitations_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_invitations",
+      "constraint_name": "dm_invitations_roles_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_invitations",
+      "constraint_name": "dm_invitations_token_hash_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "constraint_name": "dm_long_jobs_owner_kind_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "constraint_name": "dm_long_jobs_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_long_jobs",
+      "constraint_name": "dm_long_jobs_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_memberships",
+      "constraint_name": "dm_memberships_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_memberships",
+      "constraint_name": "dm_memberships_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_memberships",
+      "constraint_name": "dm_memberships_roles_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_memberships",
+      "constraint_name": "dm_memberships_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_memberships",
+      "constraint_name": "dm_memberships_user_id_organization_id_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_notifications",
+      "constraint_name": "dm_notifications_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_notifications",
+      "constraint_name": "dm_notifications_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_notifications",
+      "constraint_name": "dm_notifications_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_created_by_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_default_language_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_employee_count_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_name_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_paper_size_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_organizations",
+      "constraint_name": "dm_organizations_review_interval_months_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_platform_admins",
+      "constraint_name": "dm_platform_admins_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_platform_admins",
+      "constraint_name": "dm_platform_admins_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "constraint_name": "dm_prompt_templates_document_type_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "constraint_name": "dm_prompt_templates_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "constraint_name": "dm_prompt_templates_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_prompt_templates",
+      "constraint_name": "dm_prompt_templates_standard_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "constraint_name": "dm_quota_claims_kind_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "constraint_name": "dm_quota_claims_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "constraint_name": "dm_quota_claims_used_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_quota_claims",
+      "constraint_name": "dm_quota_claims_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_change_description_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_document_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_document_id_revision_no_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_revisions",
+      "constraint_name": "dm_revisions_revision_no_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_settings",
+      "constraint_name": "dm_settings_key_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_settings",
+      "constraint_name": "dm_settings_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "constraint_name": "dm_standard_clause_translations_clause_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "constraint_name": "dm_standard_clause_translations_clause_id_language_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_standard_clause_translations",
+      "constraint_name": "dm_standard_clause_translations_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "constraint_name": "dm_standard_clauses_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "constraint_name": "dm_standard_clauses_standard_id_clause_number_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_standard_clauses",
+      "constraint_name": "dm_standard_clauses_standard_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_standards",
+      "constraint_name": "dm_standards_code_edition_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_standards",
+      "constraint_name": "dm_standards_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_stored_files",
+      "constraint_name": "dm_stored_files_created_by_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_stored_files",
+      "constraint_name": "dm_stored_files_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_stored_files",
+      "constraint_name": "dm_stored_files_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_stored_files",
+      "constraint_name": "dm_stored_files_storage_key_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_usage_records",
+      "constraint_name": "dm_usage_records_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_usage_records",
+      "constraint_name": "dm_usage_records_organization_id_period_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "dm_usage_records",
+      "constraint_name": "dm_usage_records_period_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "dm_usage_records",
+      "constraint_name": "dm_usage_records_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "constraint_name": "dm_user_profiles_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "dm_user_profiles",
+      "constraint_name": "dm_user_profiles_user_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "constraint_name": "dm_workflow_defaults_document_type_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "constraint_name": "dm_workflow_defaults_organization_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "dm_workflow_defaults",
+      "constraint_name": "dm_workflow_defaults_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "rate_limit_counters",
+      "constraint_name": "rate_limit_counters_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "seo_metadata",
+      "constraint_name": "seo_metadata_content_type_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_metadata",
+      "constraint_name": "seo_metadata_content_type_content_id_locale_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "seo_metadata",
+      "constraint_name": "seo_metadata_locale_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_metadata",
+      "constraint_name": "seo_metadata_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "seo_metadata",
+      "constraint_name": "seo_metadata_source_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_content_type_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_locale_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_readiness_score_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_source_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "seo_revisions",
+      "constraint_name": "seo_revisions_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_audits",
+      "constraint_name": "translation_audits_job_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "translation_audits",
+      "constraint_name": "translation_audits_language_code_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_audits",
+      "constraint_name": "translation_audits_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "translation_audits",
+      "constraint_name": "translation_audits_score_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_audits",
+      "constraint_name": "translation_audits_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_glossaries",
+      "constraint_name": "translation_glossaries_course_id_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "translation_glossaries",
+      "constraint_name": "translation_glossaries_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "translation_items",
+      "constraint_name": "translation_items_item_type_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_items",
+      "constraint_name": "translation_items_job_id_fkey",
+      "contype": "f"
+    },
+    {
+      "table_name": "translation_items",
+      "constraint_name": "translation_items_job_id_item_type_item_id_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "translation_items",
+      "constraint_name": "translation_items_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "translation_items",
+      "constraint_name": "translation_items_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_jobs",
+      "constraint_name": "translation_jobs_course_id_target_language_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "translation_jobs",
+      "constraint_name": "translation_jobs_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "translation_jobs",
+      "constraint_name": "translation_jobs_progress_pct_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_jobs",
+      "constraint_name": "translation_jobs_status_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "translation_jobs",
+      "constraint_name": "translation_jobs_target_language_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "ui_string_translations",
+      "constraint_name": "ui_string_translations_key_locale_key",
+      "contype": "u"
+    },
+    {
+      "table_name": "ui_string_translations",
+      "constraint_name": "ui_string_translations_locale_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "ui_string_translations",
+      "constraint_name": "ui_string_translations_pkey",
+      "contype": "p"
+    },
+    {
+      "table_name": "ui_string_translations",
+      "constraint_name": "ui_string_translations_quality_score_check",
+      "contype": "c"
+    },
+    {
+      "table_name": "ui_string_translations",
+      "constraint_name": "ui_string_translations_status_check",
+      "contype": "c"
+    }
+  ],
+  "indexes": [
+    {
+      "tablename": "dm_approval_steps",
+      "indexname": "dm_approval_steps_pkey"
+    },
+    {
+      "tablename": "dm_approval_steps",
+      "indexname": "idx_dm_approval_steps_doc"
+    },
+    {
+      "tablename": "dm_approval_steps",
+      "indexname": "idx_dm_approval_steps_lookup"
+    },
+    {
+      "tablename": "dm_approval_steps",
+      "indexname": "idx_dm_approval_steps_user"
+    },
+    {
+      "tablename": "dm_audit_logs",
+      "indexname": "dm_audit_logs_pkey"
+    },
+    {
+      "tablename": "dm_audit_logs",
+      "indexname": "idx_dm_audit_logs_org"
+    },
+    {
+      "tablename": "dm_audit_logs",
+      "indexname": "idx_dm_audit_logs_quota_user"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "indexname": "dm_change_requests_pkey"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "indexname": "idx_dm_change_requests_org_assigned"
+    },
+    {
+      "tablename": "dm_change_requests",
+      "indexname": "idx_dm_change_requests_org_status"
+    },
+    {
+      "tablename": "dm_comments",
+      "indexname": "dm_comments_pkey"
+    },
+    {
+      "tablename": "dm_comments",
+      "indexname": "idx_dm_comments_doc"
+    },
+    {
+      "tablename": "dm_comments",
+      "indexname": "idx_dm_comments_org"
+    },
+    {
+      "tablename": "dm_departments",
+      "indexname": "dm_departments_organization_id_code_key"
+    },
+    {
+      "tablename": "dm_departments",
+      "indexname": "dm_departments_pkey"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "indexname": "dm_distribution_acks_document_id_revision_no_user_id_key"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "indexname": "dm_distribution_acks_pkey"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "indexname": "idx_dm_distribution_acks_org_doc_rev"
+    },
+    {
+      "tablename": "dm_distribution_acks",
+      "indexname": "idx_dm_distribution_acks_org_user"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "indexname": "dm_distribution_rules_pkey"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "indexname": "idx_dm_distribution_rules_org_doc"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "indexname": "uq_dm_distribution_rules_all"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "indexname": "uq_dm_distribution_rules_role"
+    },
+    {
+      "tablename": "dm_distribution_rules",
+      "indexname": "uq_dm_distribution_rules_user"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "indexname": "dm_document_acl_pkey"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "indexname": "idx_dm_document_acl_doc_user"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "indexname": "idx_dm_document_acl_org_doc"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "indexname": "uq_dm_document_acl_role"
+    },
+    {
+      "tablename": "dm_document_acl",
+      "indexname": "uq_dm_document_acl_user"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "indexname": "dm_document_locks_pkey"
+    },
+    {
+      "tablename": "dm_document_locks",
+      "indexname": "idx_dm_document_locks_org_exp"
+    },
+    {
+      "tablename": "dm_document_sequences",
+      "indexname": "dm_document_sequences_pkey"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "indexname": "dm_document_templates_organization_id_name_key"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "indexname": "dm_document_templates_pkey"
+    },
+    {
+      "tablename": "dm_document_templates",
+      "indexname": "idx_dm_document_templates_org_active"
+    },
+    {
+      "tablename": "dm_document_types",
+      "indexname": "dm_document_types_code_key"
+    },
+    {
+      "tablename": "dm_document_types",
+      "indexname": "dm_document_types_pkey"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "dm_documents_organization_id_document_number_key"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "dm_documents_pkey"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_dept"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_org_confidential"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_org_created"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_org_review_due"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_org_status"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_org_updated"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_owner"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_owner_created"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_review"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_search"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_source_request"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_standard"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_type"
+    },
+    {
+      "tablename": "dm_documents",
+      "indexname": "idx_dm_documents_verify_token"
+    },
+    {
+      "tablename": "dm_export_labels",
+      "indexname": "dm_export_labels_language_key_key"
+    },
+    {
+      "tablename": "dm_export_labels",
+      "indexname": "dm_export_labels_pkey"
+    },
+    {
+      "tablename": "dm_exports",
+      "indexname": "dm_exports_pkey"
+    },
+    {
+      "tablename": "dm_exports",
+      "indexname": "idx_dm_exports_document_id"
+    },
+    {
+      "tablename": "dm_exports",
+      "indexname": "idx_dm_exports_org"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "indexname": "dm_generation_jobs_pkey"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "indexname": "idx_dm_generation_jobs_doc"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "indexname": "idx_dm_generation_jobs_failed"
+    },
+    {
+      "tablename": "dm_generation_jobs",
+      "indexname": "idx_dm_generation_jobs_org"
+    },
+    {
+      "tablename": "dm_invitations",
+      "indexname": "dm_invitations_pkey"
+    },
+    {
+      "tablename": "dm_invitations",
+      "indexname": "dm_invitations_token_hash_key"
+    },
+    {
+      "tablename": "dm_invitations",
+      "indexname": "idx_dm_invitations_org"
+    },
+    {
+      "tablename": "dm_long_jobs",
+      "indexname": "dm_long_jobs_pkey"
+    },
+    {
+      "tablename": "dm_long_jobs",
+      "indexname": "idx_dm_long_jobs_expires_at"
+    },
+    {
+      "tablename": "dm_memberships",
+      "indexname": "dm_memberships_pkey"
+    },
+    {
+      "tablename": "dm_memberships",
+      "indexname": "dm_memberships_user_id_organization_id_key"
+    },
+    {
+      "tablename": "dm_memberships",
+      "indexname": "idx_dm_memberships_org"
+    },
+    {
+      "tablename": "dm_notifications",
+      "indexname": "dm_notifications_pkey"
+    },
+    {
+      "tablename": "dm_notifications",
+      "indexname": "idx_dm_notifications_due_lookup"
+    },
+    {
+      "tablename": "dm_notifications",
+      "indexname": "idx_dm_notifications_org"
+    },
+    {
+      "tablename": "dm_notifications",
+      "indexname": "idx_dm_notifications_unread_user"
+    },
+    {
+      "tablename": "dm_notifications",
+      "indexname": "idx_dm_notifications_user"
+    },
+    {
+      "tablename": "dm_organizations",
+      "indexname": "dm_organizations_pkey"
+    },
+    {
+      "tablename": "dm_organizations",
+      "indexname": "idx_dm_org_is_deleted"
+    },
+    {
+      "tablename": "dm_platform_admins",
+      "indexname": "dm_platform_admins_pkey"
+    },
+    {
+      "tablename": "dm_prompt_templates",
+      "indexname": "dm_prompt_templates_pkey"
+    },
+    {
+      "tablename": "dm_prompt_templates",
+      "indexname": "idx_dm_prompt_templates_lookup"
+    },
+    {
+      "tablename": "dm_quota_claims",
+      "indexname": "dm_quota_claims_pkey"
+    },
+    {
+      "tablename": "dm_revisions",
+      "indexname": "dm_revisions_document_id_revision_no_key"
+    },
+    {
+      "tablename": "dm_revisions",
+      "indexname": "dm_revisions_pkey"
+    },
+    {
+      "tablename": "dm_revisions",
+      "indexname": "idx_dm_revisions_doc_hash"
+    },
+    {
+      "tablename": "dm_revisions",
+      "indexname": "idx_dm_revisions_org_created"
+    },
+    {
+      "tablename": "dm_revisions",
+      "indexname": "idx_dm_revisions_quota_user"
+    },
+    {
+      "tablename": "dm_settings",
+      "indexname": "dm_settings_pkey"
+    },
+    {
+      "tablename": "dm_standard_clause_translations",
+      "indexname": "dm_standard_clause_translations_clause_id_language_key"
+    },
+    {
+      "tablename": "dm_standard_clause_translations",
+      "indexname": "dm_standard_clause_translations_pkey"
+    },
+    {
+      "tablename": "dm_standard_clauses",
+      "indexname": "dm_standard_clauses_pkey"
+    },
+    {
+      "tablename": "dm_standard_clauses",
+      "indexname": "dm_standard_clauses_standard_id_clause_number_key"
+    },
+    {
+      "tablename": "dm_standards",
+      "indexname": "dm_standards_code_edition_key"
+    },
+    {
+      "tablename": "dm_standards",
+      "indexname": "dm_standards_pkey"
+    },
+    {
+      "tablename": "dm_stored_files",
+      "indexname": "dm_stored_files_pkey"
+    },
+    {
+      "tablename": "dm_stored_files",
+      "indexname": "dm_stored_files_storage_key_key"
+    },
+    {
+      "tablename": "dm_stored_files",
+      "indexname": "idx_dm_stored_files_org"
+    },
+    {
+      "tablename": "dm_usage_records",
+      "indexname": "dm_usage_records_organization_id_period_key"
+    },
+    {
+      "tablename": "dm_usage_records",
+      "indexname": "dm_usage_records_pkey"
+    },
+    {
+      "tablename": "dm_user_profiles",
+      "indexname": "dm_user_profiles_pkey"
+    },
+    {
+      "tablename": "dm_workflow_defaults",
+      "indexname": "dm_workflow_defaults_pkey"
+    },
+    {
+      "tablename": "rate_limit_counters",
+      "indexname": "idx_rate_limit_counters_window"
+    },
+    {
+      "tablename": "rate_limit_counters",
+      "indexname": "idx_rate_limit_counters_window_start"
+    },
+    {
+      "tablename": "rate_limit_counters",
+      "indexname": "rate_limit_counters_pkey"
+    },
+    {
+      "tablename": "seo_metadata",
+      "indexname": "idx_seo_metadata_content"
+    },
+    {
+      "tablename": "seo_metadata",
+      "indexname": "idx_seo_metadata_locale"
+    },
+    {
+      "tablename": "seo_metadata",
+      "indexname": "idx_seo_metadata_updated_at"
+    },
+    {
+      "tablename": "seo_metadata",
+      "indexname": "seo_metadata_content_type_content_id_locale_key"
+    },
+    {
+      "tablename": "seo_metadata",
+      "indexname": "seo_metadata_pkey"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_approved_by"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_content_locale"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_drain_active"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_input_hash"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_status"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_status_created"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "idx_seo_revisions_status_source_created"
+    },
+    {
+      "tablename": "seo_revisions",
+      "indexname": "seo_revisions_pkey"
+    },
+    {
+      "tablename": "translation_audits",
+      "indexname": "idx_translation_audits_course_lang"
+    },
+    {
+      "tablename": "translation_audits",
+      "indexname": "idx_translation_audits_job_id"
+    },
+    {
+      "tablename": "translation_audits",
+      "indexname": "translation_audits_pkey"
+    },
+    {
+      "tablename": "translation_glossaries",
+      "indexname": "translation_glossaries_course_id_key"
+    },
+    {
+      "tablename": "translation_glossaries",
+      "indexname": "translation_glossaries_pkey"
+    },
+    {
+      "tablename": "translation_items",
+      "indexname": "idx_translation_items_job_status"
+    },
+    {
+      "tablename": "translation_items",
+      "indexname": "translation_items_job_id_item_type_item_id_key"
+    },
+    {
+      "tablename": "translation_items",
+      "indexname": "translation_items_pkey"
+    },
+    {
+      "tablename": "translation_jobs",
+      "indexname": "idx_translation_jobs_course_status"
+    },
+    {
+      "tablename": "translation_jobs",
+      "indexname": "idx_translation_jobs_status"
+    },
+    {
+      "tablename": "translation_jobs",
+      "indexname": "idx_translation_jobs_status_updated"
+    },
+    {
+      "tablename": "translation_jobs",
+      "indexname": "translation_jobs_course_id_target_language_key"
+    },
+    {
+      "tablename": "translation_jobs",
+      "indexname": "translation_jobs_pkey"
+    },
+    {
+      "tablename": "ui_string_translations",
+      "indexname": "idx_ui_string_translations_locale_status"
+    },
+    {
+      "tablename": "ui_string_translations",
+      "indexname": "ui_string_translations_key_locale_key"
+    },
+    {
+      "tablename": "ui_string_translations",
+      "indexname": "ui_string_translations_pkey"
+    }
+  ],
+  "triggers": [
+    {
+      "table_name": "dm_approval_steps",
+      "trigger_name": "trg_dm_approval_step_immutable",
+      "event_manipulation": "UPDATE"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "trigger_name": "trg_dm_audit_block_deletes",
+      "event_manipulation": "DELETE"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "trigger_name": "trg_dm_audit_block_edits",
+      "event_manipulation": "UPDATE"
+    },
+    {
+      "table_name": "dm_audit_logs",
+      "trigger_name": "trg_dm_audit_chain",
+      "event_manipulation": "INSERT"
+    },
+    {
+      "table_name": "dm_documents",
+      "trigger_name": "trg_dm_document_delete",
+      "event_manipulation": "DELETE"
+    },
+    {
+      "table_name": "dm_memberships",
+      "trigger_name": "trg_dm_guard_membership_mutation",
+      "event_manipulation": "DELETE"
+    },
+    {
+      "table_name": "dm_memberships",
+      "trigger_name": "trg_dm_guard_membership_mutation",
+      "event_manipulation": "UPDATE"
+    },
+    {
+      "table_name": "dm_notifications",
+      "trigger_name": "trg_dm_notification_immutable",
+      "event_manipulation": "UPDATE"
+    },
+    {
+      "table_name": "dm_revisions",
+      "trigger_name": "trg_dm_revision_hash_calc",
+      "event_manipulation": "INSERT"
+    },
+    {
+      "table_name": "dm_revisions",
+      "trigger_name": "trg_dm_revision_hash_calc",
+      "event_manipulation": "UPDATE"
+    },
+    {
+      "table_name": "seo_metadata",
+      "trigger_name": "on_seo_metadata_update_touch",
+      "event_manipulation": "UPDATE"
+    }
+  ],
+  "dm_standards_count": 4
+}
